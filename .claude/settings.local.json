@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run dev:*)",
+      "Bash(npm install)",
+      "Bash(mkdir:*)",
+      "Bash(move:*)",
+      "Bash(mv:*)",
+      "WebFetch(domain:www.census.gov)",
+      "WebFetch(domain:en.wikipedia.org)",
+      "WebFetch(domain:www.iweblists.com)",
+      "Bash(find:*)",
+      "Bash(node:*)",
+      "Bash(rm:*)",
+      "Bash(claude --version)",
+      "Bash(npx next dev:*)",
+      "Bash(npm:*)"
+    ],
+    "deny": []
+  }
+}
