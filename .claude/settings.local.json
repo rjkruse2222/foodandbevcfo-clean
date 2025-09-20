@@ -18,7 +18,9 @@
       "Bash(git push:*)",
       "Bash(git filter-branch:*)",
       "Bash(vercel:*)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git init:*)",
+      "Bash(git commit:*)"
     ],
     "deny": []
   }
