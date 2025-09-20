@@ -14,7 +14,11 @@
       "Bash(rm:*)",
       "Bash(claude --version)",
       "Bash(npx next dev:*)",
-      "Bash(npm:*)"
+      "Bash(npm:*)",
+      "Bash(git push:*)",
+      "Bash(git filter-branch:*)",
+      "Bash(vercel:*)",
+      "Bash(git add:*)"
     ],
     "deny": []
   }
